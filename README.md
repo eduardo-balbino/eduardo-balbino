@@ -1,6 +1,29 @@
-**Bio:** Fullstack Developer
+# Eduardo Balbino
 
-- Name: Eduardo Balbino
-- GitHub since: 2023-03-21
+Information Technology Student | Software Development
 
-I mainly work on full-stack web application development with a focus on media/audio. I enjoy prototyping modern interfaces, working on the backend to build stable APIs, and iterating quickly until achieving a great user experience. Always open to collaborations, feedback, and continuous learning.
+## About
+
+Technical high school student specializing in Information Technology at UNASP-SP, with an interest in software development and building practical technology solutions.
+
+Interested in understanding software systems, exploring different technologies, and developing applications with a focus on functionality, maintainability, and problem-solving.
+
+## Education
+
+**UNASP-SP — Technical High School in Information Technology**  
+Currently pursuing  
+Expected graduation: December 2028
+
+## Technical Skills
+
+- **Programming Languages:** Python, JavaScript
+- **Web Technologies:** HTML, CSS
+- **Areas of Interest:** Software Development, API Development, System Integration, Software Architecture
+
+## Professional Objective
+
+Seeking an internship opportunity in Information Technology to apply technical knowledge, gain professional experience, contribute to development projects, and strengthen software engineering skills.
+
+## Projects
+
+Currently building a portfolio of software projects focused on practical problem-solving, technical development, and continuous learning.
